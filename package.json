@@ -1,0 +1,26 @@
+{
+  "name": "nick-portfolio-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/nicholasmanha/nick-portfolio-backend#readme",
+  "bugs": {
+    "url": "https://github.com/nicholasmanha/nick-portfolio-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nicholasmanha/nick-portfolio-backend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.10"
+  }
+}
